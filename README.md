@@ -170,6 +170,7 @@ Model hosting, fine-tuning, API gateways, and inference optimization.
 - [RTK](https://github.com/rtk-ai/rtk) - Rust CLI proxy that filters and compresses command output before it reaches the LLM context.
 - [freellmapi](https://github.com/tashfeenahmed/freellmapi) - OpenAI-compatible proxy that stacks free tiers of 28 LLM providers behind a single endpoint with smart routing and failover.
 - [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) - High-speed LLM serving for local deployment with CPU/GPU heterogeneous inference.
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Runs local models on macOS, Windows and Linux and serves chat, vision, image, audio and embeddings to agents through one OpenAI-compatible endpoint, with MCP tools in its own chat.
 
 ## Security & Offensive AI
 
