@@ -127,7 +127,6 @@
 | [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) | 9.9k | LLM Infrastructure | High-speed LLM serving for local deployment with CPU/GPU heterogeneous inference |
 | [AirLLM](https://github.com/lyogavin/airllm) | 43.8k | LLM Infrastructure | Runs large language models on limited GPU memory through layer-by-layer inference without quantization |
 | [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | 2.2k | LLM Infrastructure | Desktop app and inference engine for running open-weight language models locally |
-| [GPT4Free](https://github.com/xtekky/gpt4free) | 67.1k | LLM Infrastructure | Python client that exposes multiple hosted model providers through an OpenAI-compatible interface |
 | [Cactus](https://github.com/cactus-compute/cactus) | 15.0k | LLM Infrastructure | On-device runtime for running text, speech, and vision models with tool calling on consumer hardware |
 | [Shannon](https://github.com/KeygraphHQ/shannon) | 52.6k | Security | Autonomous AI pentester for web applications and APIs that analyzes source code and executes exploits |
 | [Pentagi](https://github.com/vxcontrol/pentagi) | 35.5k | Security | Fully autonomous AI agents system for complex penetration testing tasks end-to-end |

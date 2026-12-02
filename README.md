@@ -174,7 +174,6 @@ Model hosting, fine-tuning, API gateways, and inference optimization.
 - [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) - High-speed LLM serving for local deployment with CPU/GPU heterogeneous inference.
 - [AirLLM](https://github.com/lyogavin/airllm) - Runs large language models on limited GPU memory through layer-by-layer inference without quantization.
 - [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Desktop app and inference engine for running open-weight language models locally.
-- [GPT4Free](https://github.com/xtekky/gpt4free) - Python client that exposes multiple hosted model providers through an OpenAI-compatible interface.
 - [Cactus](https://github.com/cactus-compute/cactus) - On-device runtime for running text, speech, and vision models with tool calling on consumer hardware.
 
 ## Security & Offensive AI
