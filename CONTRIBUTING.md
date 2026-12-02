@@ -1,6 +1,6 @@
 # Contributing to Awesome AgentOS
 
-Thank you for your interest in contributing! This list curates the best open-source tools, frameworks, and platforms for building agent operating systems — the full stack that gives AI agents their capabilities.
+Thank you for your interest in contributing! This list collects open-source tools, frameworks, and platforms for building agent operating systems.
 
 ## What Belongs Here
 
@@ -32,7 +32,7 @@ When in doubt, apply this test: an entry belongs on this list only if an AI agen
 Before submitting a pull request, ensure your contribution meets these criteria:
 
 - **Open source.** The project must be publicly available under an open-source license.
-- **Actively maintained.** Archived, deprecated, or unmaintained projects are not accepted.
+- **Actively maintained.** Archived, deprecated, or projects with no commits in the last 12 months are not accepted.
 - **Relevant.** The project must contribute to the agent OS ecosystem (see above).
 - **Well-described.** Provide a clear, objective description of what the project does.
 
