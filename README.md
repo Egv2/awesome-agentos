@@ -223,6 +223,8 @@ Open datasets, evaluation benchmarks, and reference collections for agent system
 
 Chat interfaces, personal AI assistants, and productivity tools.
 
+- [Alook](https://github.com/alookai/alook) - Connects local coding agents to shared channels where people and agents coordinate work.
+
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) - Enhanced ChatGPT clone with Agents, MCP, multi-model support, and enterprise features.
 - [Airi](https://github.com/moeru-ai/airi) - Self-hosted AI companion and VTuber platform with voice chat and real-time interaction.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant that runs on any OS and any platform.
