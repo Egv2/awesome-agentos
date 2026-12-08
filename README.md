@@ -250,6 +250,7 @@ Model Context Protocol servers, tool integrations, and API connectivity.
 - [JSON Render](https://github.com/vercel-labs/json-render) - Tool for dynamically rendering AI-generated JSON data into user interfaces.
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - General-purpose sandbox platform for AI applications with multi-language SDKs.
 - [Monid](https://github.com/monid-ai/monid) - Unified gateway giving agents access to 2,000+ tools across multiple providers, with endpoint discovery and per-call metering.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP servers (keyless hosted docs + Ed25519 prepaid spend-only), OpenAPI 3.0.3 spec, and Agent Skill for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## Contributing
 
