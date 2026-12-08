@@ -189,6 +189,7 @@ Penetration testing, red teaming, vulnerability scanning, and security tools.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills that detects vulnerabilities and malicious patterns.
 - [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Autonomous penetration testing using a swarm of AI agents with specialized roles.
 - [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) - Multi-agent red-teaming framework that drives reconnaissance, exploitation, and reporting through an existing coding agent.
+- [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first pre-flight security, 7-ecosystem slopsquatting, invisible Unicode prompt-injection, MCP config, and CycloneDX 1.5 SBOM scanner CLI and 10-tool read-only stdio MCP server.
 
 ## Data, Memory & Knowledge
 
