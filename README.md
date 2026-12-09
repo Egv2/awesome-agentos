@@ -149,6 +149,7 @@ Code editors, coding agents, and development tools.
 - [CodeGraph](https://github.com/colbymchenry/codegraph) - Pre-indexed code knowledge graph that auto-syncs on code changes for multiple AI coding tools.
 - [Persona](https://github.com/runtypelabs/persona) - Toolkit for creating agentic front-end experiences for the web with WebMCP support.
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Multi-agent coding orchestration platform for parallel AI-assisted development.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
 - [sandcastle](https://github.com/mattpocock/sandcastle) - TypeScript library for orchestrating sandboxed coding agents.
 - [OpenBot](https://github.com/CopilotKit/OpenBot) - Open-source coding agent for VS Code powered by CopilotKit.
 - [Mysti](https://github.com/DeepMyst/Mysti) - AI coding dream team of agents for VS Code that debate and synthesize solutions.
