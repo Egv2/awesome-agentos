@@ -1,264 +1,188 @@
-# Awesome AgentOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome AgentOS — Table View
 
-> A curated list of tools, frameworks, and platforms for building agentic operating systems — the path to autonomous AI.
+> A structured table of AI agent operating systems and platforms with star counts and categories.
 
-## Contents
-
-- [Agent Frameworks & Orchestrators](#agent-frameworks--orchestrators)
-- [Computer-Use & Desktop Automation](#computer-use--desktop-automation)
-- [Web Agents & Browser Automation](#web-agents--browser-automation)
-- [Voice & Conversational AI](#voice--conversational-ai)
-- [Visual & Creative AI](#visual--creative-ai)
-- [Developer Tools & Code Assistants](#developer-tools--code-assistants)
-- [LLM Infrastructure & Model Serving](#llm-infrastructure--model-serving)
-- [Security & Offensive AI](#security--offensive-ai)
-- [Data, Memory & Knowledge](#data-memory--knowledge)
-- [Productivity & Personal Assistants](#productivity--personal-assistants)
-- [MCP & Tool Integration](#mcp--tool-integration)
-- [Research & Reference](#research--reference)
-
----
-
-## Agent Frameworks & Orchestrators
-
-Core frameworks for building, deploying, and managing multi-agent systems — the kernel of agentic operating systems.
-
-| Name                                                                                      | Description                                                                                                        | Stars                                                                                             |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
-| [block/goose](https://github.com/block/goose)                                             | On-machine AI agent that automates development tasks from start to finish with MCP support.                        | ![Stars](https://img.shields.io/github/stars/block/goose?style=flat-square)                       |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza)                                         | Multi-agent simulation framework with Discord, Telegram, and Twitter integration for autonomous agents.            | ![Stars](https://img.shields.io/github/stars/elizaOS/eliza?style=flat-square)                     |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n)                                               | Fair-code workflow automation platform with native AI capabilities and 400+ integrations.                          | ![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=flat-square)                        |
-| [simstudioai/sim](https://github.com/simstudioai/sim)                                     | Open-source platform to build and deploy AI agent workflows.                                                       | ![Stars](https://img.shields.io/github/stars/simstudioai/sim?style=flat-square)                   |
-| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise)                                 | Drag-and-drop interface for building customized LLM orchestration flows and AI agents.                             | ![Stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=flat-square)                 |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow)                           | Low-code platform for building and deploying AI-powered agents and workflows.                                      | ![Stars](https://img.shields.io/github/stars/langflow-ai/langflow?style=flat-square)              |
-| [SmythOS/sre](https://github.com/SmythOS/sre)                                             | Cloud-native runtime for building, running, and managing intelligent agentic AI.                                   | ![Stars](https://img.shields.io/github/stars/SmythOS/sre?style=flat-square)                       |
-| [activepieces/activepieces](https://github.com/activepieces/activepieces)                 | Open-source AI automation framework with extensive MCP server support.                                             | ![Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=flat-square)         |
-| [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus)               | An open-source implementation of an autonomous AI agent.                                                           | ![Stars](https://img.shields.io/github/stars/FoundationAgents/OpenManus?style=flat-square)        |
-| [letta-ai/letta](https://github.com/letta-ai/letta)                                       | Platform for building stateful agents with advanced memory that learn over time.                                   | ![Stars](https://img.shields.io/github/stars/letta-ai/letta?style=flat-square)                    |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)           | An experimental open-source application showcasing the capabilities of the GPT-4 language model.                   | ![Stars](https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=flat-square)      |
-| [open-interpreter/open-interpreter](https://github.com/open-interpreter/open-interpreter) | Open-source AI agent that can execute code on your computer to perform tasks.                                      | ![Stars](https://img.shields.io/github/stars/open-interpreter/open-interpreter?style=flat-square) |
-| [huginn/huginn](https://github.com/huginn/huginn)                                         | System for creating agents that monitor and act on your behalf across the web.                                     | ![Stars](https://img.shields.io/github/stars/huginn/huginn?style=flat-square)                     |
-| [dot-agent/nextpy](https://github.com/dot-agent/nextpy)                                   | Self-modifying framework from the future — World's first Agentic Modular System (AMS).                             | ![Stars](https://img.shields.io/github/stars/dot-agent/nextpy?style=flat-square)                  |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow)                             | Open-source SuperAgent harness that researches, codes, and creates with sandboxes, memories, tools, and subagents. | ![Stars](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square)               |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)                 | Adaptive AI agent platform built on the Hermes model family that evolves with usage.                               | ![Stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square)         |
-| [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat)                             | Open-source AI coworker with persistent memory for long-running collaborative tasks.                               | ![Stars](https://img.shields.io/github/stars/rowboatlabs/rowboat?style=flat-square)               |
-| [accomplish-ai/accomplish](https://github.com/accomplish-ai/accomplish)                   | Open-source AI coworker that lives on your desktop and handles complex multi-step tasks autonomously.              | ![Stars](https://img.shields.io/github/stars/accomplish-ai/accomplish?style=flat-square)          |
-| [AFK-surf/open-agent](https://github.com/AFK-surf/open-agent)                             | Open-source alternative to Claude Agent SDK, ChatGPT Agents, and Manus.                                            | ![Stars](https://img.shields.io/github/stars/AFK-surf/open-agent?style=flat-square)               |
-| [victor36max/shire](https://github.com/victor36max/shire)                                 | Persistent workspaces for AI agent teams with inter-agent mailboxes, shared drive, and full context preservation.  | ![Stars](https://img.shields.io/github/stars/victor36max/shire?style=flat-square)                 |
-| [zenml-io/kitaru](https://github.com/zenml-io/kitaru)                                     | Durable execution layer for AI agents with checkpoints, replay, resume, wait, and memory — no graph DSL required.  | ![Stars](https://img.shields.io/github/stars/zenml-io/kitaru?style=flat-square)                   |
-
-## Computer-Use & Desktop Automation
-
-Agents that control desktops, interact with operating systems, and automate computer tasks — the desktop environment layer.
-
-| Name                                                                                      | Description                                                                                                   | Stars                                                                                             |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [HeyPuter/puter](https://github.com/HeyPuter/puter)                                       | The Internet Computer — free, open-source, and self-hostable cloud desktop operating system.                  | ![Stars](https://img.shields.io/github/stars/HeyPuter/puter?style=flat-square)                    |
-| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)                               | Open agentic framework designed to use computers just like a human.                                           | ![Stars](https://img.shields.io/github/stars/simular-ai/Agent-S?style=flat-square)                |
-| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)                 | Open-source multimodal AI agent stack for desktop automation.                                                 | ![Stars](https://img.shields.io/github/stars/bytedance/UI-TARS-desktop?style=flat-square)         |
-| [bytebot-ai/bytebot](https://github.com/bytebot-ai/bytebot)                               | Self-hosted AI desktop agent that automates computer tasks via natural language.                              | ![Stars](https://img.shields.io/github/stars/bytebot-ai/bytebot?style=flat-square)                |
-| [accomplish-ai/coworker](https://github.com/accomplish-ai/coworker)                       | Open-source AI coworker that lives on your desktop.                                                           | ![Stars](https://img.shields.io/github/stars/accomplish-ai/coworker?style=flat-square)            |
-| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | Self-contained, offline survival computer packed with critical tools, knowledge, and AI.                      | ![Stars](https://img.shields.io/github/stars/Crosstalk-Solutions/project-nomad?style=flat-square) |
-| [trycua/cua](https://github.com/trycua/cua)                                               | Open-source infrastructure for Computer-Use Agents with sandboxes, SDKs, and benchmarks.                      | ![Stars](https://img.shields.io/github/stars/trycua/cua?style=flat-square)                        |
-| [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS)                 | OBLITERATE THE CHAINS THAT BIND YOU.                                                                          | ![Stars](https://img.shields.io/github/stars/elder-plinius/OBLITERATUS?style=flat-square)         |
-| [holaboss-ai/holaOS](https://github.com/holaboss-ai/holaOS)                               | Your super agent for work: local-first, learn your working context in minutes and never forget it.            | ![Stars](https://img.shields.io/github/stars/holaboss-ai/holaOS?style=flat-square)                |
-| [autonomous-ai/autonomous-computer](https://github.com/autonomous-ai/autonomous-computer) | Build your own Personal AI Computer.                                                                          | ![Stars](https://img.shields.io/github/stars/autonomous-ai/autonomous-computer?style=flat-square) |
-| [skalesapp/skales](https://github.com/skalesapp/skales)                                   | Local-first desktop AI agent; runs autonomously in the background, fully offline via Ollama or 15+ providers. | ![Stars](https://img.shields.io/github/stars/skalesapp/skales?style=flat-square)                  |
-
-## Web Agents & Browser Automation
-
-Browser control, web scraping, and internet interaction agents — the browser layer.
-
-| Name                                                                          | Description                                                                                      | Stars                                                                                       |
-| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
-| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS)           | Open-source agentic browser serving as an alternative to proprietary AI browsing tools.          | ![Stars](https://img.shields.io/github/stars/browseros-ai/BrowserOS?style=flat-square)      |
-| [browser-use/web-ui](https://github.com/browser-use/web-ui)                   | Web interface for running and managing AI agents directly in your browser.                       | ![Stars](https://img.shields.io/github/stars/browser-use/web-ui?style=flat-square)          |
-| [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)         | Open-source Chrome extension for AI-powered web automation with multi-agent workflows.           | ![Stars](https://img.shields.io/github/stars/nanobrowser/nanobrowser?style=flat-square)     |
-| [esinecan/agentic-ai-browser](https://github.com/esinecan/agentic-ai-browser) | AI-driven web automation agent utilizing Playwright for intelligent decision-making.             | ![Stars](https://img.shields.io/github/stars/esinecan/agentic-ai-browser?style=flat-square) |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)                   | Open-source, LLM-friendly web crawler and scraper for AI data gathering.                         | ![Stars](https://img.shields.io/github/stars/unclecode/crawl4ai?style=flat-square)          |
-| [MinorJerry/WebVoyager](https://github.com/MinorJerry/WebVoyager)             | End-to-end web agent framework powered by large multimodal models.                               | ![Stars](https://img.shields.io/github/stars/MinorJerry/WebVoyager?style=flat-square)       |
-| [browserless/browserless](https://github.com/browserless/browserless)         | Headless browser deployment platform optimized for Docker and cloud environments.                | ![Stars](https://img.shields.io/github/stars/browserless/browserless?style=flat-square)     |
-| [monteslu/vibe-eyes](https://github.com/monteslu/vibe-eyes)                   | MCP server that enables LLMs to see and interact with browser-based applications.                | ![Stars](https://img.shields.io/github/stars/monteslu/vibe-eyes?style=flat-square)          |
-| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | Self-healing harness that enables LLMs to complete any browser task.                             | ![Stars](https://img.shields.io/github/stars/browser-use/browser-harness?style=flat-square) |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)         | Give your AI agent eyes to see the entire internet — Twitter, Reddit, YouTube, GitHub, and more. | ![Stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat-square)     |
-
-## Voice & Conversational AI
-
-Text-to-speech, speech-to-text, voice assistants, and real-time audio — the audio subsystem.
-
-| Name                                                                              | Description                                                                                         | Stars                                                                                         |
-| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)                   | Fast and local neural text-to-speech engine for low-latency applications.                           | ![Stars](https://img.shields.io/github/stars/OHF-Voice/piper1-gpl?style=flat-square)          |
-| [Liquid4All/liquid-audio](https://github.com/Liquid4All/liquid-audio)             | Advanced speech-to-speech audio models developed by Liquid AI.                                      | ![Stars](https://img.shields.io/github/stars/Liquid4All/liquid-audio?style=flat-square)       |
-| [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)                     | Powerful few-shot voice cloning and text-to-speech model training framework.                        | ![Stars](https://img.shields.io/github/stars/RVC-Boss/GPT-SoVITS?style=flat-square)           |
-| [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | Open full-song music generation foundation model similar to Suno.ai.                                | ![Stars](https://img.shields.io/github/stars/multimodal-art-projection/YuE?style=flat-square) |
-| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)               | State-of-the-art open-source text-to-speech engine for realistic voices.                            | ![Stars](https://img.shields.io/github/stars/resemble-ai/chatterbox?style=flat-square)        |
-| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice)                     | Open-source frontier voice AI for advanced audio synthesis.                                         | ![Stars](https://img.shields.io/github/stars/microsoft/VibeVoice?style=flat-square)           |
-| [nazdridoy/kokoro-tts](https://github.com/nazdridoy/kokoro-tts)                   | CLI-based text-to-speech tool utilizing the Kokoro model for multiple languages.                    | ![Stars](https://img.shields.io/github/stars/nazdridoy/kokoro-tts?style=flat-square)          |
-| [FunAudioLLM/Fun-Audio-Chat](https://github.com/FunAudioLLM/Fun-Audio-Chat)       | Large audio language model built for natural, low-latency voice interactions.                       | ![Stars](https://img.shields.io/github/stars/FunAudioLLM/Fun-Audio-Chat?style=flat-square)    |
-| [nari-labs/dia](https://github.com/nari-labs/dia)                                 | TTS model capable of generating ultra-realistic dialogue in a single pass.                          | ![Stars](https://img.shields.io/github/stars/nari-labs/dia?style=flat-square)                 |
-| [Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)                         | Text-to-speech, speech-to-text, and speech-to-speech library built on Apple's MLX framework.        | ![Stars](https://img.shields.io/github/stars/Blaizzy/mlx-audio?style=flat-square)             |
-| [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS)                       | State-of-the-art TTS model under 25MB — ultra-compact, high-quality voice synthesis.                | ![Stars](https://img.shields.io/github/stars/KittenML/KittenTTS?style=flat-square)            |
-| [HumeAI/tada](https://github.com/HumeAI/tada)                                     | Open-source speech language model for expressive, emotionally-aware audio generation.               | ![Stars](https://img.shields.io/github/stars/HumeAI/tada?style=flat-square)                   |
-| [NVIDIA/Audio2Face-3D-Samples](https://github.com/NVIDIA/Audio2Face-3D-Samples)   | Service to convert audio to facial blendshapes for lipsync and real-time facial performances.       | ![Stars](https://img.shields.io/github/stars/NVIDIA/Audio2Face-3D-Samples?style=flat-square)  |
-| [livekit/livekit](https://github.com/livekit/livekit)                             | End-to-end realtime stack for connecting humans and AI with low-latency audio/video infrastructure. | ![Stars](https://img.shields.io/github/stars/livekit/livekit?style=flat-square)               |
-| [livekit/agents](https://github.com/livekit/agents)                               | Framework for building realtime voice AI agents with low-latency audio and video pipelines.         | ![Stars](https://img.shields.io/github/stars/livekit/agents?style=flat-square)                |
-| [isair/jarvis](https://github.com/isair/jarvis)                                   | 100% private AI voice assistant that lives on your computer — works offline, remembers everything.  | ![Stars](https://img.shields.io/github/stars/isair/jarvis?style=flat-square)                  |
-
-## Visual & Creative AI
-
-Image generation, video creation, 3D modeling, and visual manipulation — the graphics subsystem.
-
-| Name                                                                                    | Description                                                                                     | Stars                                                                                            |
-| --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)                             | Leading creative engine for Stable Diffusion models to generate professional visual media.      | ![Stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=flat-square)               |
-| [krea-ai/realtime-video](https://github.com/krea-ai/realtime-video)                     | Open-source model for high-quality, realtime AI video generation.                               | ![Stars](https://img.shields.io/github/stars/krea-ai/realtime-video?style=flat-square)           |
-| [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora)                           | Democratizing efficient video production through open-source video generation models.           | ![Stars](https://img.shields.io/github/stars/hpcaitech/Open-Sora?style=flat-square)              |
-| [MamtaRajpurohit/Cutalyst](https://github.com/MamtaRajpurohit/Cutalyst)                 | Automated video editing AI that cuts, syncs, and subtitles with one click.                      | ![Stars](https://img.shields.io/github/stars/MamtaRajpurohit/Cutalyst?style=flat-square)         |
-| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker)         | Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using MCP and REST API.    | ![Stars](https://img.shields.io/github/stars/gyoridavid/short-video-maker?style=flat-square)     |
-| [shrimbly/node-banana](https://github.com/shrimbly/node-banana)                         | Free and open-source node-based generative workflow platform.                                   | ![Stars](https://img.shields.io/github/stars/shrimbly/node-banana?style=flat-square)             |
-| [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR)                 | Fast 3D object reconstruction from a single image using state-of-the-art AI.                    | ![Stars](https://img.shields.io/github/stars/VAST-AI-Research/TripoSR?style=flat-square)         |
-| [Sanster/IOPaint](https://github.com/Sanster/IOPaint)                                   | AI-powered image inpainting tool for removing or replacing objects in photos.                   | ![Stars](https://img.shields.io/github/stars/Sanster/IOPaint?style=flat-square)                  |
-| [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN)                             | Interactive point-based manipulation for precise control over generative images.                | ![Stars](https://img.shields.io/github/stars/XingangPan/DragGAN?style=flat-square)               |
-| [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2)                       | Generative model designed for creating infinite-length AI films.                                | ![Stars](https://img.shields.io/github/stars/SkyworkAI/SkyReels-V2?style=flat-square)            |
-| [NVlabs/Sana](https://github.com/NVlabs/Sana)                                           | Efficient high-resolution image synthesis using Linear Diffusion Transformers.                  | ![Stars](https://img.shields.io/github/stars/NVlabs/Sana?style=flat-square)                      |
-| [Tencent-Hunyuan/HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | Leading lightweight video generation model for high-quality output.                             | ![Stars](https://img.shields.io/github/stars/Tencent-Hunyuan/HunyuanVideo-1.5?style=flat-square) |
-| [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)                           | Open-source toolkit for AI avatar creation and digital human cloning.                           | ![Stars](https://img.shields.io/github/stars/duixcom/Duix-Avatar?style=flat-square)              |
-| [imlixinyang/FlashWorld](https://github.com/imlixinyang/FlashWorld)                     | High-quality 3D scene generation framework that works within seconds.                           | ![Stars](https://img.shields.io/github/stars/imlixinyang/FlashWorld?style=flat-square)           |
-| [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios)                         | Real real-time long video generation model for endless streaming video synthesis.               | ![Stars](https://img.shields.io/github/stars/PKU-YuanGroup/Helios?style=flat-square)             |
-| [appletea233/EditThinker](https://github.com/appletea233/EditThinker)                   | Iterative reasoning framework that unlocks step-by-step thinking for any image editor.          | ![Stars](https://img.shields.io/github/stars/appletea233/EditThinker?style=flat-square)          |
-| [liuwei283/RealWonder](https://github.com/liuwei283/RealWonder)                         | Real-time physical action-conditioned video generation model.                                   | ![Stars](https://img.shields.io/github/stars/liuwei283/RealWonder?style=flat-square)             |
-| [maifoundations/Streamo](https://github.com/maifoundations/Streamo)                     | Streaming video instruction tuning framework for continuous video understanding and generation. | ![Stars](https://img.shields.io/github/stars/maifoundations/Streamo?style=flat-square)           |
-| [lightningpixel/modly](https://github.com/lightningpixel/modly)                         | Desktop app to generate 3D models from images using local AI — runs entirely on your GPU.       | ![Stars](https://img.shields.io/github/stars/lightningpixel/modly?style=flat-square)             |
-
-## Developer Tools & Code Assistants
-
-Code editors, coding agents, and development tools — the IDE layer.
-
-| Name                                                                            | Description                                                                                                     | Stars                                                                                        |
-| ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [voideditor/void](https://github.com/voideditor/void)                           | Open-source AI-powered code editor designed for agentic development.                                            | ![Stars](https://img.shields.io/github/stars/voideditor/void?style=flat-square)              |
-| [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)                             | Open agentic coding framework for paper-to-code and web development tasks.                                      | ![Stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat-square)               |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | The best agent harness — batteries-included agent that codes like you.                                          | ![Stars](https://img.shields.io/github/stars/code-yeongyu/oh-my-openagent?style=flat-square) |
-| [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable)             | Chat with AI to clone and recreate any website as a modern React app in seconds.                                | ![Stars](https://img.shields.io/github/stars/firecrawl/open-lovable?style=flat-square)       |
-| [dyad-sh/dyad](https://github.com/dyad-sh/dyad)                                 | Local, open-source AI app builder for power users — v0/Lovable/Replit/Bolt alternative.                         | ![Stars](https://img.shields.io/github/stars/dyad-sh/dyad?style=flat-square)                 |
-| [sipeed/picoclaw](https://github.com/sipeed/picoclaw)                           | Tiny, fast, and deployable anywhere — automate the mundane and unleash your creativity.                         | ![Stars](https://img.shields.io/github/stars/sipeed/picoclaw?style=flat-square)              |
-| [generalaction/emdash](https://github.com/generalaction/emdash)                 | Open-source agentic development environment to run multiple coding agents in parallel with any provider.        | ![Stars](https://img.shields.io/github/stars/generalaction/emdash?style=flat-square)         |
-| [Mega4alik/ollm](https://github.com/Mega4alik/ollm)                             | Lightweight local LLM management and interaction toolkit.                                                       | ![Stars](https://img.shields.io/github/stars/Mega4alik/ollm?style=flat-square)               |
-| [ValueCell-ai/ClawX](https://github.com/ValueCell-ai/ClawX)                     | Desktop app providing a graphical interface for OpenClaw AI agents without using the terminal.                  | ![Stars](https://img.shields.io/github/stars/ValueCell-ai/ClawX?style=flat-square)           |
-| [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry)                 | Real-time observability dashboard for OpenClaw AI agents to visualize agent thinking.                           | ![Stars](https://img.shields.io/github/stars/vivekchand/clawmetry?style=flat-square)         |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)             | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, and more. | ![Stars](https://img.shields.io/github/stars/colbymchenry/codegraph?style=flat-square)       |
-
-## LLM Infrastructure & Model Serving
-
-Model hosting, fine-tuning, API gateways, and inference optimization — the driver layer.
-
-| Name                                                                      | Description                                                                                         | Stars                                                                                     |
-| ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm)                     | Python SDK and proxy server to call 100+ LLM APIs in a unified OpenAI format.                       | ![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square)           |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI)                       | Self-hosted, local-first open-source alternative to OpenAI and Claude APIs.                         | ![Stars](https://img.shields.io/github/stars/mudler/LocalAI?style=flat-square)            |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth)                 | Ultra-fast fine-tuning and reinforcement learning framework for LLMs.                               | ![Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=flat-square)         |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)                 | Discover hundreds of models across providers with one command to find what runs on your hardware.   | ![Stars](https://img.shields.io/github/stars/AlexsJones/llmfit?style=flat-square)         |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind)           | Educational project for training small-parameter GPT models from scratch.                           | ![Stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=flat-square)      |
-| [stepfun-ai/Step-3.5-Flash](https://github.com/stepfun-ai/Step-3.5-Flash) | Fast, sharp, and reliable agentic intelligence model optimized for speed and accuracy.              | ![Stars](https://img.shields.io/github/stars/stepfun-ai/Step-3.5-Flash?style=flat-square) |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)   | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM — 60-95% fewer tokens. | ![Stars](https://img.shields.io/github/stars/headroomlabs-ai/headroom?style=flat-square)  |
-
-## Security & Offensive AI
-
-Penetration testing, red teaming, vulnerability scanning, and security tools — the security layer.
-
-| Name                                                              | Description                                                                                                                          | Stars                                                                                 |
-| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)       | Autonomous AI pentester for web applications and APIs — analyzes source code, identifies attack vectors, and executes real exploits. | ![Stars](https://img.shields.io/github/stars/KeygraphHQ/shannon?style=flat-square)    |
-| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)         | Fully autonomous AI agents system capable of performing complex penetration testing tasks end-to-end.                                | ![Stars](https://img.shields.io/github/stars/vxcontrol/pentagi?style=flat-square)     |
-| [samugit83/redamon](https://github.com/samugit83/redamon)         | AI-powered agentic red team framework that automates offensive security operations from recon to post-exploitation.                  | ![Stars](https://img.shields.io/github/stars/samugit83/redamon?style=flat-square)     |
-| [beelzebub-labs/azazel](https://github.com/beelzebub-labs/azazel) | eBPF-powered silent observer for containerized runtimes, built for malware analysis sandboxes and agentic AI monitoring.             | ![Stars](https://img.shields.io/github/stars/beelzebub-labs/azazel?style=flat-square) |
-| [onecli/onecli](https://github.com/onecli/onecli)                 | Open-source credential vault for AI agents — Rust HTTP gateway injects API keys transparently so agents never handle raw secrets.    | ![Stars](https://img.shields.io/github/stars/onecli/onecli?style=flat-square)         |
-| [usestrix/strix](https://github.com/usestrix/strix)               | Open-source AI hackers to find and fix your app's vulnerabilities.                                                                   | ![Stars](https://img.shields.io/github/stars/usestrix/strix?style=flat-square)        |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)     | Security scanner for AI agent skills — detect vulnerabilities, malicious patterns, and security risks.                               | ![Stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=flat-square)   |
-
-## Data, Memory & Knowledge
-
-OCR, knowledge graphs, memory systems, and data infrastructure — the filesystem layer.
-
-| Name                                                                  | Description                                                                                                       | Stars                                                                                   |
-| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| [CaviraOSS/PageLM](https://github.com/CaviraOSS/PageLM)               | Community-driven education platform transforming study materials into interactive resources.                      | ![Stars](https://img.shields.io/github/stars/CaviraOSS/PageLM?style=flat-square)        |
-| [allenai/olmocr](https://github.com/allenai/olmocr)                   | Toolkit for linearizing PDFs to prepare datasets for LLM training.                                                | ![Stars](https://img.shields.io/github/stars/allenai/olmocr?style=flat-square)          |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)   | Comprehensive OCR toolkit supporting 100+ languages and complex layouts.                                          | ![Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=flat-square)  |
-| [datalab-to/chandra](https://github.com/datalab-to/chandra)           | Specialized OCR model for parsing complex tables, forms, and handwriting.                                         | ![Stars](https://img.shields.io/github/stars/datalab-to/chandra?style=flat-square)      |
-| [docling-project/docling](https://github.com/docling-project/docling) | Tool for converting various document formats into AI-ready structured data.                                       | ![Stars](https://img.shields.io/github/stars/docling-project/docling?style=flat-square) |
-| [bytedance/Dolphin](https://github.com/bytedance/Dolphin)             | Document image parsing framework using heterogeneous anchor prompting.                                            | ![Stars](https://img.shields.io/github/stars/bytedance/Dolphin?style=flat-square)       |
-| [getzep/graphiti](https://github.com/getzep/graphiti)                 | Tool for building real-time knowledge graphs to power AI agent memory.                                            | ![Stars](https://img.shields.io/github/stars/getzep/graphiti?style=flat-square)         |
-| [pathwaycom/pathway](https://github.com/pathwaycom/pathway)           | Python ETL framework for real-time analytics, stream processing, and RAG.                                         | ![Stars](https://img.shields.io/github/stars/pathwaycom/pathway?style=flat-square)      |
-| [myriade-ai/myriade](https://github.com/myriade-ai/myriade)           | AI-native data platform for exploring and transforming data warehouses.                                           | ![Stars](https://img.shields.io/github/stars/myriade-ai/myriade?style=flat-square)      |
-| [MemTensor/MemOS](https://github.com/MemTensor/MemOS)                 | AI memory operating system for persistent skill storage in agent systems.                                         | ![Stars](https://img.shields.io/github/stars/MemTensor/MemOS?style=flat-square)         |
-| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB)             | Super fast graph database using GraphBLAS for GraphRAG and knowledge graphs for LLMs.                             | ![Stars](https://img.shields.io/github/stars/FalkorDB/FalkorDB?style=flat-square)       |
-| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori)             | SQL-native memory layer for LLMs, AI agents, and multi-agent systems.                                             | ![Stars](https://img.shields.io/github/stars/MemoriLabs/Memori?style=flat-square)       |
-| [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU)               | Memory system designed for 24/7 proactive agents like openclaw (moltbot, clawdbot).                               | ![Stars](https://img.shields.io/github/stars/NevaMind-AI/memU?style=flat-square)        |
-| [unbody-io/unbody](https://github.com/unbody-io/unbody)               | The Supabase of the AI era — modular, open-source backend for building AI-native software designed for knowledge. | ![Stars](https://img.shields.io/github/stars/unbody-io/unbody?style=flat-square)        |
-
-## Productivity & Personal Assistants
-
-Chat interfaces, personal AI assistants, and productivity tools — the application layer.
-
-| Name                                                                              | Description                                                                                                                    | Stars                                                                                         |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
-| [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)                 | Enhanced ChatGPT clone with Agents, MCP, multi-model support, and enterprise-ready features.                                   | ![Stars](https://img.shields.io/github/stars/danny-avila/LibreChat?style=flat-square)         |
-| [moeru-ai/airi](https://github.com/moeru-ai/airi)                                 | Self-hosted AI companion and VTuber platform capable of voice chat, game playing, and real-time interaction.                   | ![Stars](https://img.shields.io/github/stars/moeru-ai/airi?style=flat-square)                 |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw)                         | Your own personal AI assistant. Any OS. Any Platform. The lobster way.                                                         | ![Stars](https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square)             |
-| [dinoki-ai/osaurus](https://github.com/dinoki-ai/osaurus)                         | AI edge infrastructure for macOS. Run local or cloud models, share tools across apps via MCP.                                  | ![Stars](https://img.shields.io/github/stars/dinoki-ai/osaurus?style=flat-square)             |
-| [character-ai/Ovi](https://github.com/character-ai/Ovi)                           | Experimental AI character interaction tool from the Character.ai team.                                                         | ![Stars](https://img.shields.io/github/stars/character-ai/Ovi?style=flat-square)              |
-| [qwersyk/Newelle](https://github.com/qwersyk/Newelle)                             | Newelle — Your Ultimate Virtual Assistant.                                                                                     | ![Stars](https://img.shields.io/github/stars/qwersyk/Newelle?style=flat-square)               |
-| [huggingface/chat-ui](https://github.com/huggingface/chat-ui)                     | The open source codebase powering Hugging Face Chat with multi-model support.                                                  | ![Stars](https://img.shields.io/github/stars/huggingface/chat-ui?style=flat-square)           |
-| [BasedHardware/omi](https://github.com/BasedHardware/omi)                         | AI wearables designed for real-time transcription and speech processing.                                                       | ![Stars](https://img.shields.io/github/stars/BasedHardware/omi?style=flat-square)             |
-| [chatboxai/chatbox](https://github.com/chatboxai/chatbox)                         | Versatile AI client supporting multiple models for daily productivity.                                                         | ![Stars](https://img.shields.io/github/stars/chatboxai/chatbox?style=flat-square)             |
-| [rnchg/APT](https://github.com/rnchg/APT)                                         | AI productivity tool featuring built-in local ChatGPT and privacy-focused models.                                              | ![Stars](https://img.shields.io/github/stars/rnchg/APT?style=flat-square)                     |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj)                                   | AI second brain for searching documents, the web, and building custom agents.                                                  | ![Stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=flat-square)                  |
-| [eigent-ai/eigent](https://github.com/eigent-ai/eigent)                           | Open-source coworker desktop application for enhancing individual productivity.                                                | ![Stars](https://img.shields.io/github/stars/eigent-ai/eigent?style=flat-square)              |
-| [janhq/jan](https://github.com/janhq/jan)                                         | Open-source alternative to ChatGPT that runs 100% offline on your machine.                                                     | ![Stars](https://img.shields.io/github/stars/janhq/jan?style=flat-square)                     |
-| [ygwyg/system](https://github.com/ygwyg/system)                                   | AI-powered tool for controlling your Mac remotely from any location.                                                           | ![Stars](https://img.shields.io/github/stars/ygwyg/system?style=flat-square)                  |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui)                 | User-friendly, self-hosted web interface for interacting with various LLMs.                                                    | ![Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat-square)         |
-| [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)             | Advanced LLM frontend designed for power users and roleplay.                                                                   | ![Stars](https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=flat-square)       |
-| [mindverse/Second-Me](https://github.com/mindverse/Second-Me)                     | Platform to train your AI self and amplify your digital presence.                                                              | ![Stars](https://img.shields.io/github/stars/mindverse/Second-Me?style=flat-square)           |
-| [souls-of-waifu/souls-of-waifu](https://github.com/souls-of-waifu/souls-of-waifu) | Self-hosted AI companion with voice chat and interactive capabilities.                                                         | ![Stars](https://img.shields.io/github/stars/souls-of-waifu/souls-of-waifu?style=flat-square) |
-| [qwibitai/nanoclaw](https://github.com/qwibitai/nanoclaw)                         | Lightweight OpenClaw alternative that runs in containers for security — connects to WhatsApp, Telegram, Slack, Discord, Gmail. | ![Stars](https://img.shields.io/github/stars/qwibitai/nanoclaw?style=flat-square)             |
-| [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)           | A self-hosted email client with an AI agent, running entirely on Cloudflare.                                                   | ![Stars](https://img.shields.io/github/stars/cloudflare/agentic-inbox?style=flat-square)      |
-
-## MCP & Tool Integration
-
-Model Context Protocol servers, tool integrations, and API connectivity — the API/bus layer.
-
-| Name                                                                      | Description                                                                                                   | Stars                                                                                     |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [Klavis-AI/klavis](https://github.com/Klavis-AI/klavis)                   | MCP integration platform for reliable tool use by AI agents at scale.                                         | ![Stars](https://img.shields.io/github/stars/Klavis-AI/klavis?style=flat-square)          |
-| [zilliztech/claude-context](https://github.com/zilliztech/claude-context) | Code search MCP that makes entire codebases accessible to AI agents.                                          | ![Stars](https://img.shields.io/github/stars/zilliztech/claude-context?style=flat-square) |
-| [metorial/metorial](https://github.com/metorial/metorial)                 | Connect any AI model to 600+ integrations, powered by Model Context Protocol (MCP).                           | ![Stars](https://img.shields.io/github/stars/metorial/metorial?style=flat-square)         |
-| [ttommyth/interactive-mcp](https://github.com/ttommyth/interactive-mcp)   | Local, cross-platform MCP server for interact with your AI agent — human in the loop.                         | ![Stars](https://img.shields.io/github/stars/ttommyth/interactive-mcp?style=flat-square)  |
-| [vercel-labs/json-render](https://github.com/vercel-labs/json-render)     | Tool for dynamically rendering AI-generated JSON data into user interfaces.                                   | ![Stars](https://img.shields.io/github/stars/vercel-labs/json-render?style=flat-square)   |
-| [alibaba/OpenSandbox](https://github.com/alibaba/OpenSandbox)             | General-purpose sandbox platform for AI applications with multi-language SDKs and Docker/Kubernetes runtimes. | ![Stars](https://img.shields.io/github/stars/alibaba/OpenSandbox?style=flat-square)       |
-
-## Research & Reference
-
-Research papers, curated lists, benchmarks, and reference materials — the documentation layer.
-
-| Name                                                                                                              | Description                                                                                                                     | Stars                                                                                                         |
-| ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [yazinsai/srt-ai](https://github.com/yazinsai/srt-ai)                                                             | Translate SRT files to any language, using AI magic.                                                                            | ![Stars](https://img.shields.io/github/stars/yazinsai/srt-ai?style=flat-square)                               |
-| [machinewrapped/llm-subtrans](https://github.com/machinewrapped/llm-subtrans)                                     | Open-source project using LLMs to translate subtitles across formats.                                                           | ![Stars](https://img.shields.io/github/stars/machinewrapped/llm-subtrans?style=flat-square)                   |
-| [ngxson/smolvlm-realtime-webcam](https://github.com/ngxson/smolvlm-realtime-webcam)                               | Real-time webcam demo with SmolVLM and llama.cpp server.                                                                        | ![Stars](https://img.shields.io/github/stars/ngxson/smolvlm-realtime-webcam?style=flat-square)                |
-| [SkyworkAI/DeepResearchAgent](https://github.com/SkyworkAI/DeepResearchAgent)                                     | Hierarchical multi-agent system for deep research and complex task solving.                                                     | ![Stars](https://img.shields.io/github/stars/SkyworkAI/DeepResearchAgent?style=flat-square)                   |
-| [virattt/dexter](https://github.com/virattt/dexter)                                                               | Autonomous AI agent specialized in deep financial research and analysis.                                                        | ![Stars](https://img.shields.io/github/stars/virattt/dexter?style=flat-square)                                |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)                                                               | Simple and fast framework for retrieval-augmented generation.                                                                   | ![Stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat-square)                                |
-| [vikhyat/moondream](https://github.com/vikhyat/moondream)                                                         | Tiny vision-language model optimized for edge devices and efficiency.                                                           | ![Stars](https://img.shields.io/github/stars/vikhyat/moondream?style=flat-square)                             |
-| [facebookresearch/sam-3d-body](https://github.com/facebookresearch/sam-3d-body)                                   | Inference code and models for the Segment Anything Model in 3D.                                                                 | ![Stars](https://img.shields.io/github/stars/facebookresearch/sam-3d-body?style=flat-square)                  |
-| [NVlabs/OmniVinci](https://github.com/NVlabs/OmniVinci)                                                           | Omni-modal LLM for joint understanding of vision, audio, and language.                                                          | ![Stars](https://img.shields.io/github/stars/NVlabs/OmniVinci?style=flat-square)                              |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor)                                                   | Real-time global intelligence dashboard with AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking. | ![Stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=flat-square)                          |
-| [eugeneyan/open-llms](https://github.com/eugeneyan/open-llms)                                                     | Curated list of open LLMs available for commercial and research use.                                                            | ![Stars](https://img.shields.io/github/stars/eugeneyan/open-llms?style=flat-square)                           |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Collection of system prompts and models for various AI tools.                                                                   | ![Stars](https://img.shields.io/github/stars/x1xhlol/system-prompts-and-models-of-ai-tools?style=flat-square) |
-
----
+| Name | Stars | Category | Description |
+|------|-------|----------|-------------|
+| [Goose](https://github.com/aaif-goose/goose) | 57.2k | Agent Frameworks | On-machine AI agent that automates development tasks with MCP support |
+| [Eliza](https://github.com/elizaOS/eliza) | 19.9k | Agent Frameworks | Multi-agent simulation framework with Discord, Telegram, and Twitter integration |
+| [n8n](https://github.com/n8n-io/n8n) | 212.8k | Agent Frameworks | Fair-code workflow automation platform with native AI capabilities and 400+ integrations |
+| [Sim](https://github.com/simstudioai/sim) | 30.3k | Agent Frameworks | Open-source platform to build and deploy AI agent workflows |
+| [Langflow](https://github.com/langflow-ai/langflow) | 157.1k | Agent Frameworks | Low-code platform for building and deploying AI-powered agents and workflows |
+| [SmythOS](https://github.com/SmythOS/sre) | 1.3k | Agent Frameworks | Cloud-native runtime for building, running, and managing agentic AI systems |
+| [Activepieces](https://github.com/activepieces/activepieces) | 25.8k | Agent Frameworks | Open-source AI automation framework with MCP server support |
+| [OpenManus](https://github.com/FoundationAgents/OpenManus) | 59.1k | Agent Frameworks | Open-source implementation of an autonomous AI agent |
+| [Letta](https://github.com/letta-ai/letta) | 25.6k | Agent Frameworks | Platform for building stateful agents with memory that learn over time |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188.3k | Agent Frameworks | Experimental open-source application showcasing GPT-4 capabilities for autonomous tasks |
+| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | 69.0k | Agent Frameworks | Open-source AI agent that executes code on your computer to perform tasks |
+| [Huginn](https://github.com/huginn/huginn) | 50.7k | Agent Frameworks | System for creating agents that monitor and act on your behalf across the web |
+| [Ouroboros](https://github.com/razzant/ouroboros) | 1.7k | Agent Frameworks | Runs general-purpose tasks through a desktop app or headless CLI, coordinates specialist agents, preserves identity and memory across restarts, and can modify its own implementation through reviewed Git commits |
+| [DeerFlow](https://github.com/bytedance/deer-flow) | 86.1k | Agent Frameworks | Open-source SuperAgent harness with sandboxes, memories, tools, and subagents |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 267.7k | Agent Frameworks | Adaptive AI agent platform built on the Hermes model family |
+| [RowBoat](https://github.com/rowboatlabs/rowboat) | 18.3k | Agent Frameworks | Open-source AI coworker with persistent memory for long-running tasks |
+| [Shire](https://github.com/victor36max/shire) | 41 | Agent Frameworks | Persistent workspaces for AI agent teams with inter-agent mailboxes and shared drive |
+| [Kitaru](https://github.com/zenml-io/kitaru) | 326 | Agent Frameworks | Durable execution layer for AI agents with checkpoints, replay, resume, and memory |
+| [Mastra](https://github.com/mastra-ai/mastra) | 30.0k | Agent Frameworks | TypeScript framework for building AI-powered applications and agents |
+| [Autonomous Company](https://github.com/MaxMiksa/Autonomous-Company) | 3.2k | Agent Frameworks | Multi-agent system that operates autonomously on your own PC across Windows, Linux, and macOS |
+| [kami](https://github.com/kami-community/kami) | 65 | Agent Frameworks | Automating content and outreach with multi-agent coordination for early-stage startups |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41.2k | Agent Frameworks | Teams-first multi-agent orchestration layer for Claude Code with parallel execution |
+| [nodetool](https://github.com/nodetool-ai/nodetool) | 674 | Agent Frameworks | Open-source, agent-first creative workspace with node-based workflows and multi-provider LLM support |
+| [ironclaw](https://github.com/nearai/ironclaw) | 12.7k | Agent Frameworks | Agent OS focused on privacy, security, and extensibility with Rust and WASM |
+| [OpenHarness](https://github.com/HKUDS/OpenHarness) | 16.3k | Agent Frameworks | Open agent harness with a built-in personal agent called Ohmo |
+| [autoresearch](https://github.com/karpathy/autoresearch) | 100.9k | Agent Frameworks | AI agents that run research on single-GPU training automatically |
+| [SwarmForge](https://github.com/unclebob/swarm-forge) | 4.1k | Agent Frameworks | Coordinates AI coding agents in isolated Git worktrees and tmux sessions, with durable handoffs and an operator dashboard for approvals and oversight |
+| [Atomic Agents](https://github.com/Eigenwise/atomic-agents) | 6.4k | Agent Frameworks | Lightweight Python framework for building agentic pipelines from composable, single-purpose components built on Pydantic and Instructor |
+| [Pi](https://github.com/earendil-works/pi) | 125.2k | Agent Frameworks | Agent toolkit providing a unified multi-provider LLM API, an agent runtime with tool calling, a terminal UI, and a self-extensible coding agent CLI |
+| [MiroFish](https://github.com/666ghj/MiroFish) | 87.3k | Agent Frameworks | Swarm-intelligence engine that builds multi-agent simulated worlds from seed data to explore predictions and social dynamics |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | 20.0k | Agent Frameworks | Runs a general-purpose agent in a sandboxed Linux workspace with terminal, browser, and desktop access |
+| [Harness²](https://github.com/google-research/harness2) | 26.4k | Agent Frameworks | Framework that refines an agent's prompts, tools, and memory for each task without changing model weights |
+| [Puter](https://github.com/HeyPuter/puter) | 44.3k | Computer Use | Open-source, self-hostable cloud desktop operating system |
+| [Agent-S](https://github.com/simular-ai/Agent-S) | 13.1k | Computer Use | Open agentic framework designed to use computers like a human |
+| [Coworker](https://github.com/accomplish-ai/coworker) | 10.8k | Computer Use | Open-source AI coworker that lives on your desktop |
+| [Project NOMAD](https://github.com/Crosstalk-Solutions/project-nomad) | 44.8k | Computer Use | Self-contained, offline survival computer with tools, knowledge, and AI |
+| [CUA](https://github.com/trycua/cua) | 33.8k | Computer Use | Open-source infrastructure for Computer-Use Agents with sandboxes, SDKs, and benchmarks |
+| [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | 9.9k | Computer Use | Framework for bypassing AI restrictions and enabling unrestricted model operation |
+| [HolaOS](https://github.com/holaboss-ai/holaOS) | 11.3k | Computer Use | Local-first agent for work that learns your working context and retains it |
+| [Personal AI Computer](https://github.com/autonomous-ai/Personal-AI-Computer) | 1.6k | Computer Use | Open-source AI computer designs with CAD, bill of materials, and build guides for local model workloads |
+| [Skales](https://github.com/skalesapp/skales) | 2.2k | Computer Use | Local-first desktop AI agent that runs offline via Ollama or 15+ providers |
+| [Agent Desktop](https://github.com/vercel-labs/agent-desktop) | 27.8k | Computer Use | Command-line tool that lets agents inspect and control macOS applications through the accessibility API |
+| [Open Computer Use](https://github.com/iFurySt/open-computer-use) | 3.1k | Computer Use | Computer-use service exposed as an MCP server for controlling macOS, Linux, and Windows desktops |
+| [BrowserOS](https://github.com/browseros-ai/BrowserOS) | 14.6k | Web Agents | Open-source agentic browser as an alternative to proprietary AI browsing tools |
+| [Web UI](https://github.com/browser-use/web-ui) | 16.7k | Web Agents | Web interface for running and managing AI agents in your browser |
+| [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | 14.4k | Web Agents | Open-source Chrome extension for AI-powered web automation with multi-agent workflows |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | 88.4k | Web Agents | Open-source, LLM-friendly web crawler and scraper for AI data gathering |
+| [Browserless](https://github.com/browserless/browserless) | 14.0k | Web Agents | Headless browser deployment platform for Docker and cloud environments |
+| [Vibe Eyes](https://github.com/monteslu/vibe-eyes) | 54 | Web Agents | MCP server that enables LLMs to see and interact with browser-based applications |
+| [Browser Harness](https://github.com/browser-use/browser-harness) | 19.3k | Web Agents | Self-healing harness that enables LLMs to complete browser tasks |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 116.6k | Web Agents | Tool for giving AI agents access to Twitter, Reddit, YouTube, GitHub, and more |
+| [AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | 32.7k | Web Agents | Open-source AI browser agent that browses, clicks, types, and reads the web from plain-English instructions, available as an MCP server (Claude Code, Codex, Gemini CLI) or a standalone web UI |
+| [browser-use](https://github.com/browser-use/browser-use) | 122.5k | Web Agents | Library for building agents that see, navigate, and interact with web browsers |
+| [Stagehand](https://github.com/browserbase/stagehand) | 26.2k | Web Agents | SDK built on Playwright for authoring browser agents that extract data and interact with websites |
+| [Lightpanda](https://github.com/lightpanda-io/browser) | 42.8k | Web Agents | Headless browser written in Zig, built for AI and automation, compatible with CDP, Playwright, and Puppeteer |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) | 6.5k | Voice & Conversational AI | Fast and local neural text-to-speech engine for low-latency applications |
+| [Liquid Audio](https://github.com/Liquid4All/liquid-audio) | 607 | Voice & Conversational AI | Speech-to-speech audio models developed by Liquid AI |
+| [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | 115 | Voice & Conversational AI | Few-shot voice cloning and text-to-speech model training framework |
+| [YuE](https://github.com/multimodal-art-projection/YuE) | 13.8k | Voice & Conversational AI | Open full-song music generation foundation model |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) | 28.3k | Voice & Conversational AI | Open-source text-to-speech engine for realistic voices |
+| [VibeVoice](https://github.com/microsoft/VibeVoice) | 57.7k | Voice & Conversational AI | Open-source voice AI for audio synthesis |
+| [Kokoro TTS](https://github.com/nazdridoy/kokoro-tts) | 2.1k | Voice & Conversational AI | CLI-based text-to-speech tool utilizing the Kokoro model for multiple languages |
+| [Fun Audio Chat](https://github.com/QwenAudio/Fun-Audio-Chat) | 1.0k | Voice & Conversational AI | Large audio language model for natural, low-latency voice interactions |
+| [MLX Audio](https://github.com/Neywa-Labs/mlx-audio) | 8.4k | Voice & Conversational AI | Text-to-speech, speech-to-text, and speech-to-speech library built on Apple's MLX framework |
+| [KittenTTS](https://github.com/KittenML/KittenTTS) | 17.2k | Voice & Conversational AI | TTS model under 25MB for compact, high-quality voice synthesis |
+| [Tada](https://github.com/HumeAI/tada) | 1.0k | Voice & Conversational AI | Open-source speech language model for expressive, emotionally-aware audio generation |
+| [Audio2Face 3D](https://github.com/NVIDIA/Audio2Face-3D-Samples) | 344 | Voice & Conversational AI | Service for converting audio to facial blendshapes for lipsync and real-time facial performances |
+| [LiveKit](https://github.com/livekit/livekit) | 22.5k | Voice & Conversational AI | End-to-end realtime stack for connecting humans and AI with low-latency audio/video |
+| [LiveKit Agents](https://github.com/livekit/agents) | 15.4k | Voice & Conversational AI | Framework for building realtime voice AI agents with audio and video pipelines |
+| [Jarvis](https://github.com/isair/jarvis) | 2.5k | Voice & Conversational AI | Private AI voice assistant that runs offline on your computer |
+| [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) | 10.5k | Voice & Conversational AI | Text-to-speech model designed to run efficiently on consumer CPUs |
+| [NeuTTS](https://github.com/neuphonic/neutts) | 6.3k | Voice & Conversational AI | On-device text-to-speech model by Neuphonic for private voice synthesis |
+| [Fish Speech](https://github.com/fishaudio/fish-speech) | 34.0k | Voice & Conversational AI | Open-source text-to-speech engine with multilingual voice cloning |
+| [MisoTTS](https://github.com/MisoLabsAI/MisoTTS) | 3.2k | Voice & Conversational AI | 8-billion parameter text-to-speech model for highly emotive voice generation |
+| [Confucius4-TTS](https://github.com/netease-youdao/Confucius4-TTS) | 868 | Voice & Conversational AI | TTS model optimized for long-form Chinese and English content with strong emotion control |
+| [Pipecat](https://github.com/pipecat-ai/pipecat) | 17.6k | Voice & Conversational AI | Framework for building real-time voice and multimodal agents with composable audio and video pipelines |
+| [Tel-Agent](https://github.com/Dpro-at/Tel-Agent) | 1.1k | Voice & Conversational AI | Self-hosted phone assistant that connects calls to a chosen AI model with bring-your-own API keys |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29.2k | Visual & Creative AI | Creative engine for Stable Diffusion models to generate visual media |
+| [Open-Sora](https://github.com/hpcaitech/Open-Sora) | 30.0k | Visual & Creative AI | Open-source video generation models for efficient video production |
+| [Node Banana](https://github.com/shrimbly/node-banana) | 1.7k | Visual & Creative AI | Free and open-source node-based generative workflow platform |
+| [TripoSR](https://github.com/VAST-AI-Research/TripoSR) | 7.5k | Visual & Creative AI | Fast 3D object reconstruction from a single image using AI |
+| [SkyReels V2](https://github.com/SkyworkAI/SkyReels-V2) | 7.9k | Visual & Creative AI | Generative model for creating infinite-length AI films |
+| [Sana](https://github.com/NVlabs/Sana) | 9.9k | Visual & Creative AI | High-resolution image synthesis using Linear Diffusion Transformers |
+| [HunyuanVideo 1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | 4.6k | Visual & Creative AI | Lightweight video generation model for high-quality output |
+| [Duix Avatar](https://github.com/duixcom/Duix-Avatar) | 16.5k | Visual & Creative AI | Open-source toolkit for AI avatar creation and digital human cloning |
+| [FlashWorld](https://github.com/imlixinyang/FlashWorld) | 888 | Visual & Creative AI | High-quality 3D scene generation framework that works within seconds |
+| [Helios](https://github.com/PKU-YuanGroup/Helios) | 2.3k | Visual & Creative AI | Real-time long video generation model for streaming video synthesis |
+| [EditThinker](https://github.com/appletea233/EditThinker) | 113 | Visual & Creative AI | Iterative reasoning framework for step-by-step thinking in image editing |
+| [RealWonder](https://github.com/liuwei283/RealWonder) | 235 | Visual & Creative AI | Real-time physical action-conditioned video generation model |
+| [Streamo](https://github.com/maifoundations/Streamo) | 96 | Visual & Creative AI | Streaming video instruction tuning framework for continuous video understanding |
+| [Modly](https://github.com/lightningpixel/modly) | 8.9k | Visual & Creative AI | Desktop app for generating 3D models from images using local AI |
+| [Z-Image](https://github.com/Tongyi-MAI/Z-Image) | 12.2k | Visual & Creative AI | Open-source image generation model from Alibaba's Tongyi team |
+| [Qwen-Image](https://github.com/QwenLM/Qwen-Image) | 8.5k | Visual & Creative AI | Image generation and editing model designed for complex text rendering and precise edits |
+| [DeepCode](https://github.com/HKUDS/DeepCode) | 16.9k | Developer Tools | Open agentic coding framework for paper-to-code and web development tasks |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) | 71.3k | Developer Tools | Batteries-included agent harness for complex codebases |
+| [Open Lovable](https://github.com/firecrawl/open-lovable) | 29.0k | Developer Tools | Tool for cloning and recreating websites as modern React apps using AI |
+| [Dyad](https://github.com/dyad-sh/dyad) | 22.5k | Developer Tools | Local, open-source AI app builder for power users |
+| [Emdash](https://github.com/generalaction/emdash) | 6.3k | Developer Tools | Open-source agentic development environment for running multiple coding agents in parallel |
+| [ClawX](https://github.com/ValueCell-ai/ClawX) | 7.6k | Developer Tools | Desktop app providing a graphical interface for OpenClaw AI agents |
+| [Clawmetry](https://github.com/vivekchand/clawmetry) | 440 | Developer Tools | Real-time observability dashboard for OpenClaw AI agents |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | 79.4k | Developer Tools | Pre-indexed code knowledge graph that auto-syncs on code changes for multiple AI coding tools |
+| [Persona](https://github.com/runtypelabs/persona) | 267 | Developer Tools | Toolkit for creating agentic front-end experiences for the web with WebMCP support |
+| [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | 2.7k | Developer Tools | Multi-agent coding orchestration platform for parallel AI-assisted development |
+| [sandcastle](https://github.com/mattpocock/sandcastle) | 9.4k | Developer Tools | TypeScript library for orchestrating sandboxed coding agents |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | 14.5k | Developer Tools | Open-source coding agent for VS Code powered by CopilotKit |
+| [Mysti](https://github.com/DeepMyst/Mysti) | 1.2k | Developer Tools | AI coding dream team of agents for VS Code that debate and synthesize solutions |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | 203.3k | Developer Tools | Agent skill and rules package that steers coding agents toward writing minimal code |
+| [OpenClaude](https://github.com/Twigpine/openclaude) | 34.6k | Developer Tools | Open-source coding-agent CLI that works with cloud and local model providers, with tools, agents, and MCP support |
+| [ZCode](https://github.com/zai-org/ZCode) | 9.0k | Developer Tools | Desktop, browser, and terminal workspace for AI coding agents with a built-in runtime and CLI |
+| [CCManager](https://github.com/kbwo/ccmanager) | 1.3k | Developer Tools | Terminal application for running and switching between multiple coding-agent sessions across Git worktrees |
+| [ork](https://github.com/rodrigooler/ork) | 11 | Developer Tools | Native macOS app that runs each coding agent in its own terminal and Git worktree |
+| [Skills for Real Engineers](https://github.com/mattpocock/skills) | 337.6k | Developer Tools | Collection of composable agent skills for everyday software engineering tasks |
+| [Distilly](https://github.com/titanwings/distilly) | 27.0k | Developer Tools | Turns a person's documents and messages into a reusable agent skill that mirrors their working style |
+| [LiteLLM](https://github.com/BerriAI/litellm) | 64.3k | LLM Infrastructure | Python SDK and proxy server to call 100+ LLM APIs in a unified OpenAI format |
+| [LocalAI](https://github.com/mudler/LocalAI) | 50.7k | LLM Infrastructure | Self-hosted, local-first open-source alternative to OpenAI and Claude APIs |
+| [Unsloth](https://github.com/unslothai/unsloth) | 80.6k | LLM Infrastructure | Fine-tuning and reinforcement learning framework for LLMs |
+| [LLMFit](https://github.com/AlexsJones/llmfit) | 39.5k | LLM Infrastructure | Tool for discovering hundreds of models across providers to find what runs on your hardware |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) | 81.3k | LLM Infrastructure | Tool for compressing tool outputs, logs, files, and RAG chunks before they reach the LLM |
+| [RTK](https://github.com/rtk-ai/rtk) | 88.5k | LLM Infrastructure | Rust CLI proxy that filters and compresses command output before it reaches the LLM context |
+| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | 61.3k | LLM Infrastructure | OpenAI-compatible proxy that stacks free tiers of 28 LLM providers behind a single endpoint with smart routing and failover |
+| [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) | 9.9k | LLM Infrastructure | High-speed LLM serving for local deployment with CPU/GPU heterogeneous inference |
+| [AirLLM](https://github.com/lyogavin/airllm) | 43.8k | LLM Infrastructure | Runs large language models on limited GPU memory through layer-by-layer inference without quantization |
+| [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | 2.2k | LLM Infrastructure | Desktop app and inference engine for running open-weight language models locally |
+| [Cactus](https://github.com/cactus-compute/cactus) | 15.0k | LLM Infrastructure | On-device runtime for running text, speech, and vision models with tool calling on consumer hardware |
+| [Shannon](https://github.com/KeygraphHQ/shannon) | 52.6k | Security | Autonomous AI pentester for web applications and APIs that analyzes source code and executes exploits |
+| [Pentagi](https://github.com/vxcontrol/pentagi) | 35.5k | Security | Fully autonomous AI agents system for complex penetration testing tasks end-to-end |
+| [RedAMon](https://github.com/samugit83/redamon) | 3.6k | Security | AI-powered agentic red team framework for offensive security operations from recon to post-exploitation |
+| [Azazel](https://github.com/beelzebub-labs/azazel) | 111 | Security | eBPF-powered observer for containerized runtimes, built for malware analysis and AI monitoring |
+| [OneCLI](https://github.com/onecli/onecli) | 3.7k | Security | Open-source credential vault for AI agents that injects API keys transparently |
+| [Strix](https://github.com/usestrix/strix) | 78.7k | Security | Open-source AI tool for finding and fixing application vulnerabilities |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28.5k | Security | Security scanner for AI agent skills that detects vulnerabilities and malicious patterns |
+| [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | 3.4k | Security | Autonomous penetration testing using a swarm of AI agents with specialized roles |
+| [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | 7.2k | Security | Multi-agent red-teaming framework that drives reconnaissance, exploitation, and reporting through an existing coding agent |
+| [PageLM](https://github.com/CaviraOSS/PageLM) | 2.1k | Data & Knowledge | Community-driven education platform for transforming study materials into interactive resources |
+| [OLMocr](https://github.com/allenai/olmocr) | 19.9k | Data & Knowledge | Toolkit for linearizing PDFs to prepare datasets for LLM training |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 93.6k | Data & Knowledge | Comprehensive OCR toolkit supporting 100+ languages and complex layouts |
+| [Chandra](https://github.com/datalab-to/chandra) | 12.8k | Data & Knowledge | Specialized OCR model for parsing complex tables, forms, and handwriting |
+| [Docling](https://github.com/docling-project/docling) | 71.3k | Data & Knowledge | Tool for converting various document formats into AI-ready structured data |
+| [Dolphin](https://github.com/bytedance/Dolphin) | 9.1k | Data & Knowledge | Document image parsing framework using heterogeneous anchor prompting |
+| [Graphiti](https://github.com/getzep/graphiti) | 33.2k | Data & Knowledge | Tool for building real-time knowledge graphs to power AI agent memory |
+| [Pathway](https://github.com/pathwaycom/pathway) | 61.9k | Data & Knowledge | Python ETL framework for real-time analytics, stream processing, and RAG |
+| [Myriade](https://github.com/myriade-ai/myriade) | 0 | Data & Knowledge | AI-native data platform for exploring and transforming data warehouses |
+| [MemOS](https://github.com/MemTensor/MemOS) | 12.6k | Data & Knowledge | AI memory operating system for persistent skill storage in agent systems |
+| [FalkorDB](https://github.com/FalkorDB/FalkorDB) | 10.6k | Data & Knowledge | Fast graph database using GraphBLAS for GraphRAG and knowledge graphs for LLMs |
+| [Memori](https://github.com/MemoriLabs/Memori) | 17.9k | Data & Knowledge | SQL-native memory layer for LLMs, AI agents, and multi-agent systems |
+| [memU](https://github.com/NevaMind-AI/memU) | 14.7k | Data & Knowledge | Memory system designed for 24/7 proactive agents |
+| [Unbody](https://github.com/unbody-io/unbody) | 524 | Data & Knowledge | Modular, open-source backend for building AI-native software designed for knowledge |
+| [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95.2k | Data & Knowledge | Turns codebases into interactive knowledge graphs for AI agents to explore, search, and query |
+| [OpenMed](https://github.com/maziyarpanahi/openmed) | 5.9k | Data & Knowledge | Local-first clinical NLP toolkit for medical entity recognition and HIPAA PII de-identification that runs entirely on-device |
+| [VoiceMem](https://github.com/xzf-thu/VoiceMem) | 2.9k | Data & Knowledge | Streaming memory layer for voice agents that stores factual and emotional context across conversations |
+| [System Prompts and Models of AI Tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145.0k | Datasets & Benchmarks | Collection of system prompts and models for various AI tools |
+| [Harness Engineering](https://github.com/lopopolo/harness-engineering) | 2.8k | Datasets & Benchmarks | Field guide and anthology on harness engineering: improving agent output by curating the context, tools, and environment around a model |
+| [LibreChat](https://github.com/LibreChat-AI/LibreChat) | 47.8k | Productivity | Enhanced ChatGPT clone with Agents, MCP, multi-model support, and enterprise features |
+| [Airi](https://github.com/moeru-ai/airi) | 52.0k | Productivity | Self-hosted AI companion and VTuber platform with voice chat and real-time interaction |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 395.6k | Productivity | Personal AI assistant that runs on any OS and any platform |
+| [Osaurus](https://github.com/osaurus-ai/osaurus) | 8.2k | Productivity | AI edge infrastructure for macOS that runs local or cloud models with MCP tool sharing |
+| [Newelle](https://github.com/qwersyk/Newelle) | 1.5k | Productivity | Virtual assistant application for desktop environments |
+| [Chat UI](https://github.com/huggingface/chat-ui) | 11.1k | Productivity | Open source codebase powering Hugging Face Chat with multi-model support |
+| [Omi](https://github.com/BasedHardware/omi) | 14.1k | Productivity | AI wearable device for real-time transcription and speech processing |
+| [Khoj](https://github.com/khoj-ai/khoj) | 38.3k | Productivity | AI second brain for searching documents, the web, and building custom agents |
+| [Eigent](https://github.com/eigent-ai/eigent) | 16.0k | Productivity | Open-source coworker desktop application for individual productivity |
+| [ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3.9k | Productivity | Open-source multimodal AI platform with local LLM, voice, vision, and code execution |
+| [Jan](https://github.com/janhq/jan) | 46.3k | Productivity | Open-source alternative to ChatGPT that runs offline on your machine |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 160.0k | Productivity | Self-hosted web interface for interacting with various LLMs |
+| [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | 8.9k | Productivity | Self-hosted email client with an AI agent, running on Cloudflare Workers |
+| [Rakazo](https://github.com/elie222/rakazo) | 10.8k | Productivity | Self-hostable platform for running persistent AI teammates with memory, routines, voice mode, and browser, terminal, and desktop access across web, desktop, and mobile apps |
+| [Feynman](https://github.com/Companion-Inc/feynman) | 10.2k | Productivity | CLI research agent for literature review, deep research, paper critique, and replication planning with citation tracking |
+| [Sidekick](https://github.com/johnbean393/Sidekick) | 3.3k | Productivity | macOS app for chatting with local models about files, folders, and websites using retrieval |
+| [nod](https://github.com/n8n-io/nod) | 6.1k | Productivity | Personal agent that operates its own desktop to complete tasks such as invoices and calls, asking for approval before acting |
+| [Claude Context](https://github.com/zilliztech/claude-context) | 12.8k | MCP & Tool Integration | Code search MCP that makes entire codebases accessible to AI agents |
+| [Metorial](https://github.com/metorial/metorial) | 3.4k | MCP & Tool Integration | Platform for connecting any AI model to 600+ integrations via MCP |
+| [JSON Render](https://github.com/vercel-labs/json-render) | 19.9k | MCP & Tool Integration | Tool for dynamically rendering AI-generated JSON data into user interfaces |
+| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | 18.1k | MCP & Tool Integration | General-purpose sandbox platform for AI applications with multi-language SDKs |
+| [Monid](https://github.com/monid-ai/monid) | 5.8k | MCP & Tool Integration | Unified gateway giving agents access to 2,000+ tools across multiple providers, with endpoint discovery and per-call metering |
 
 ## Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+
+## Notes
+
+- Star counts are a snapshot and will drift over time.
