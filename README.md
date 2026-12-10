@@ -26,6 +26,7 @@ Frameworks for building, deploying, and managing multi-agent systems.
 - [Eliza](https://github.com/elizaOS/eliza) - Multi-agent simulation framework with Discord, Telegram, and Twitter integration.
 - [n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities and 400+ integrations.
 - [Sim](https://github.com/simstudioai/sim) - Open-source platform to build and deploy AI agent workflows.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane that runs agent runtimes such as Hermes and OpenClaw on your own Kubernetes cluster with Helm and records every conversation, tool call, log, and cost.
 - [Langflow](https://github.com/langflow-ai/langflow) - Low-code platform for building and deploying AI-powered agents and workflows.
 - [SmythOS](https://github.com/SmythOS/sre) - Cloud-native runtime for building, running, and managing agentic AI systems.
 - [Activepieces](https://github.com/activepieces/activepieces) - Open-source AI automation framework with MCP server support.
