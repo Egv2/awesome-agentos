@@ -54,6 +54,7 @@ Frameworks for building, deploying, and managing multi-agent systems.
 - [MiroFish](https://github.com/666ghj/MiroFish) - Swarm-intelligence engine that builds multi-agent simulated worlds from seed data to explore predictions and social dynamics.
 - [Agent Zero](https://github.com/agent0ai/agent-zero) - Runs a general-purpose agent in a sandboxed Linux workspace with terminal, browser, and desktop access.
 - [Harness²](https://github.com/google-research/harness2) - Framework that refines an agent's prompts, tools, and memory for each task without changing model weights.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Runs business operations with agents that work from shared data tables, files, and knowledge, using Temporal-backed workflows and server-enforced approval steps.
 
 ## Computer-Use & Desktop Automation
 
