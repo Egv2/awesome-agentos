@@ -213,6 +213,7 @@ OCR, knowledge graphs, memory systems, and data infrastructure.
 - [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Turns codebases into interactive knowledge graphs for AI agents to explore, search, and query.
 - [OpenMed](https://github.com/maziyarpanahi/openmed) - Local-first clinical NLP toolkit for medical entity recognition and HIPAA PII de-identification that runs entirely on-device.
 - [VoiceMem](https://github.com/xzf-thu/VoiceMem) - Streaming memory layer for voice agents that stores factual and emotional context across conversations.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Stores coding-agent memories linked to the functions and files they describe, flags them when that code changes, and serves a code index, document search and run history over MCP.
 
 ## Datasets & Benchmarks
 
