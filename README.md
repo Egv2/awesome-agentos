@@ -256,6 +256,7 @@ Model Context Protocol servers, tool integrations, and API connectivity.
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - General-purpose sandbox platform for AI applications with multi-language SDKs.
 - [Monid](https://github.com/monid-ai/monid) - Unified gateway giving agents access to 2,000+ tools across multiple providers, with endpoint discovery and per-call metering.
 - [Datacircle](https://github.com/waynehamadi/datacircle) - Lets agents compare GTM data APIs by price, limits and score through an open MCP server and API with no key.
+- [QuorumProof](https://quorumproof.com/docs/) - Free read-only remote Streamable HTTP MCP server (`https://quorumproof.com/mcp`, registry `com.quorumproof/quorumproof-mcp`) and MIT offline evidence verifier CLI ([quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify)) for deterministic live domain DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculators.
 
 ## Contributing
 
