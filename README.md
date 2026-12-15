@@ -245,6 +245,7 @@ Chat interfaces, personal AI assistants, and productivity tools.
 - [EXTREMELY Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) - Runs a fleet of autonomous AI agents on your own Mac, Windows or Linux computer, working on a schedule around the clock.
 - [Sidekick](https://github.com/johnbean393/Sidekick) - macOS app for chatting with local models about files, folders, and websites using retrieval.
 - [nod](https://github.com/n8n-io/nod) - Personal agent that operates its own desktop to complete tasks such as invoices and calls, asking for approval before acting.
+- [Lille](https://github.com/Townsvilledh/free-agent) - Runs an autonomous AI agent on Android with persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet with hard spending caps.
 
 ## MCP & Tool Integration
 
