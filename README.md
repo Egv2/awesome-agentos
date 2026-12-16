@@ -230,6 +230,7 @@ Chat interfaces, personal AI assistants, and productivity tools.
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) - Enhanced ChatGPT clone with Agents, MCP, multi-model support, and enterprise features.
 - [Airi](https://github.com/moeru-ai/airi) - Self-hosted AI companion and VTuber platform with voice chat and real-time interaction.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant that runs on any OS and any platform.
+- [Chase](https://github.com/iglm/chase) - Lightweight personal agent in a single Go binary, with deterministic local tools, Markdown memory, and terminal, desktop, and Android interfaces.
 - [Osaurus](https://github.com/osaurus-ai/osaurus) - AI edge infrastructure for macOS that runs local or cloud models with MCP tool sharing.
 - [Newelle](https://github.com/qwersyk/Newelle) - Virtual assistant application for desktop environments.
 - [Chat UI](https://github.com/huggingface/chat-ui) - Open source codebase powering Hugging Face Chat with multi-model support.
