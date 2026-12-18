@@ -67,6 +67,7 @@ Agents that control desktops, interact with operating systems, and automate comp
 - [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) - Framework for bypassing AI restrictions and enabling unrestricted model operation.
 - [HolaOS](https://github.com/holaboss-ai/holaOS) - Local-first agent for work that learns your working context and retains it.
 - [Personal AI Computer](https://github.com/autonomous-ai/Personal-AI-Computer) - Open-source AI computer designs with CAD, bill of materials, and build guides for local model workloads.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Runs local-first AI agents on your own machine with Rust and Tauri, letting them work with files, the browser and desktop apps after your approval.
 - [Skales](https://github.com/skalesapp/skales) - Local-first desktop AI agent that runs offline via Ollama or 15+ providers.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - Command-line tool that lets agents inspect and control macOS applications through the accessibility API.
 - [Open Computer Use](https://github.com/iFurySt/open-computer-use) - Computer-use service exposed as an MCP server for controlling macOS, Linux, and Windows desktops.
