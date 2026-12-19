@@ -70,6 +70,7 @@ Agents that control desktops, interact with operating systems, and automate comp
 - [Skales](https://github.com/skalesapp/skales) - Local-first desktop AI agent that runs offline via Ollama or 15+ providers.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - Command-line tool that lets agents inspect and control macOS applications through the accessibility API.
 - [Open Computer Use](https://github.com/iFurySt/open-computer-use) - Computer-use service exposed as an MCP server for controlling macOS, Linux, and Windows desktops.
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android agent running Codex CLI natively with a background VirtualDisplay automation engine, Set-of-Mark vision grounding, and 1-tap Shizuku / Wireless ADB control.
 
 ## Web Agents & Browser Automation
 
