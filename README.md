@@ -70,6 +70,7 @@ Agents that control desktops, interact with operating systems, and automate comp
 - [Skales](https://github.com/skalesapp/skales) - Local-first desktop AI agent that runs offline via Ollama or 15+ providers.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - Command-line tool that lets agents inspect and control macOS applications through the accessibility API.
 - [Open Computer Use](https://github.com/iFurySt/open-computer-use) - Computer-use service exposed as an MCP server for controlling macOS, Linux, and Windows desktops.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Web Agents & Browser Automation
 
