@@ -239,6 +239,7 @@ Chat interfaces, personal AI assistants, and productivity tools.
 - [ClaraVerse](https://github.com/claraverse-space/ClaraVerse) - Open-source multimodal AI platform with local LLM, voice, vision, and code execution.
 - [Jan](https://github.com/janhq/jan) - Open-source alternative to ChatGPT that runs offline on your machine.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web interface for interacting with various LLMs.
+- [ChatTable](https://github.com/Garyxie-ing/chattable) - Runs a multi-AI group-chat roundtable where several models discuss together and leave with a result.
 - [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) - Self-hosted email client with an AI agent, running on Cloudflare Workers.
 - [Rakazo](https://github.com/elie222/rakazo) - Self-hostable platform for running persistent AI teammates with memory, routines, voice mode, and browser, terminal, and desktop access across web, desktop, and mobile apps.
 - [Feynman](https://github.com/Companion-Inc/feynman) - CLI research agent for literature review, deep research, paper critique, and replication planning with citation tracking.
