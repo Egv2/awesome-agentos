@@ -191,6 +191,8 @@ Penetration testing, red teaming, vulnerability scanning, and security tools.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills that detects vulnerabilities and malicious patterns.
 - [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Autonomous penetration testing using a swarm of AI agents with specialized roles.
 - [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) - Multi-agent red-teaming framework that drives reconnaissance, exploitation, and reporting through an existing coding agent.
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Scans agent and MCP server code across nine SDKs and seven languages for reliability and security misconfigurations, then applies the suggested fixes as targeted edits.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an isolated sandbox, observes the network destinations it actually reaches, and drafts a least-privilege network policy from that evidence.
 
 ## Data, Memory & Knowledge
 
@@ -256,6 +258,7 @@ Model Context Protocol servers, tool integrations, and API connectivity.
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - General-purpose sandbox platform for AI applications with multi-language SDKs.
 - [Monid](https://github.com/monid-ai/monid) - Unified gateway giving agents access to 2,000+ tools across multiple providers, with endpoint discovery and per-call metering.
 - [Datacircle](https://github.com/waynehamadi/datacircle) - Lets agents compare GTM data APIs by price, limits and score through an open MCP server and API with no key.
+- [Agent Reliability Skills](https://github.com/trustabl/agent-reliability-skills) - Reads a repository's dependency manifests to find the agent SDKs it uses and generates a repo-specific SKILL.md of reliability rules for coding agents.
 
 ## Contributing
 
