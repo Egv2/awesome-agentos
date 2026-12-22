@@ -70,6 +70,7 @@ Agents that control desktops, interact with operating systems, and automate comp
 - [Skales](https://github.com/skalesapp/skales) - Local-first desktop AI agent that runs offline via Ollama or 15+ providers.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) - Command-line tool that lets agents inspect and control macOS applications through the accessibility API.
 - [Open Computer Use](https://github.com/iFurySt/open-computer-use) - Computer-use service exposed as an MCP server for controlling macOS, Linux, and Windows desktops.
+- [Fast urPal](https://github.com/Sh1fuIs/urPal) - Splits web tasks between two Gemini Live agents on Windows and routes spoken corrections to the affected search.
 
 ## Web Agents & Browser Automation
 
