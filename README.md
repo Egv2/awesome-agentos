@@ -161,6 +161,7 @@ Code editors, coding agents, and development tools.
 - [ork](https://github.com/rodrigooler/ork) - Native macOS app that runs each coding agent in its own terminal and Git worktree.
 - [Skills for Real Engineers](https://github.com/mattpocock/skills) - Collection of composable agent skills for everyday software engineering tasks.
 - [Distilly](https://github.com/titanwings/distilly) - Turns a person's documents and messages into a reusable agent skill that mirrors their working style.
+- [Olivares AI](https://github.com/olivaresai/olivares) - Runs Claude Code, Codex, OpenCode, and other coding agents for several people on one Linux server, with browser sessions, approvals, and a signed audit record.
 
 ## LLM Infrastructure & Model Serving
 
