@@ -201,6 +201,7 @@ OCR, knowledge graphs, memory systems, and data infrastructure.
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Comprehensive OCR toolkit supporting 100+ languages and complex layouts.
 - [Chandra](https://github.com/datalab-to/chandra) - Specialized OCR model for parsing complex tables, forms, and handwriting.
 - [Docling](https://github.com/docling-project/docling) - Tool for converting various document formats into AI-ready structured data.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Parses PDFs, scans, and Office files into Markdown or schema fields with page positions, callable by agents over MCP or HTTP.
 - [Dolphin](https://github.com/bytedance/Dolphin) - Document image parsing framework using heterogeneous anchor prompting.
 - [Graphiti](https://github.com/getzep/graphiti) - Tool for building real-time knowledge graphs to power AI agent memory.
 - [Pathway](https://github.com/pathwaycom/pathway) - Python ETL framework for real-time analytics, stream processing, and RAG.
