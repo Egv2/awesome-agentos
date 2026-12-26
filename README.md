@@ -256,6 +256,7 @@ Model Context Protocol servers, tool integrations, and API connectivity.
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - General-purpose sandbox platform for AI applications with multi-language SDKs.
 - [Monid](https://github.com/monid-ai/monid) - Unified gateway giving agents access to 2,000+ tools across multiple providers, with endpoint discovery and per-call metering.
 - [Datacircle](https://github.com/waynehamadi/datacircle) - Lets agents compare GTM data APIs by price, limits and score through an open MCP server and API with no key.
+- [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) - Open-source MIT MCP server (Official MCP Registry v1.1.0, Glama Grade A) giving AI agents zero-auth access to 38 Win64 and Universal macOS audio plugins, mixing chain builders, 5 permanently free plugins, and published SHA-256 checksums.
 
 ## Contributing
 
