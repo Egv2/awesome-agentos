@@ -209,6 +209,7 @@ OCR, knowledge graphs, memory systems, and data infrastructure.
 - [FalkorDB](https://github.com/FalkorDB/FalkorDB) - Fast graph database using GraphBLAS for GraphRAG and knowledge graphs for LLMs.
 - [Memori](https://github.com/MemoriLabs/Memori) - SQL-native memory layer for LLMs, AI agents, and multi-agent systems.
 - [memU](https://github.com/NevaMind-AI/memU) - Memory system designed for 24/7 proactive agents.
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) - Retrieves source quotes for agent memories and preserves earlier versions after corrections.
 - [Unbody](https://github.com/unbody-io/unbody) - Modular, open-source backend for building AI-native software designed for knowledge.
 - [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) - Turns codebases into interactive knowledge graphs for AI agents to explore, search, and query.
 - [OpenMed](https://github.com/maziyarpanahi/openmed) - Local-first clinical NLP toolkit for medical entity recognition and HIPAA PII de-identification that runs entirely on-device.
