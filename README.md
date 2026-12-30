@@ -161,6 +161,7 @@ Code editors, coding agents, and development tools.
 - [ork](https://github.com/rodrigooler/ork) - Native macOS app that runs each coding agent in its own terminal and Git worktree.
 - [Skills for Real Engineers](https://github.com/mattpocock/skills) - Collection of composable agent skills for everyday software engineering tasks.
 - [Distilly](https://github.com/titanwings/distilly) - Turns a person's documents and messages into a reusable agent skill that mirrors their working style.
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) multiplayer AI team chat workspace connecting local Claude Code, Codex, OpenCode, and Pi agents into shared channels with mobile/web remote control ([guide](https://alook.ai/blog/multiplayer-claude-code)).
 
 ## LLM Infrastructure & Model Serving
 
