@@ -38,6 +38,7 @@
 | [Harness²](https://github.com/google-research/harness2) | 26.4k | Agent Frameworks | Framework that refines an agent's prompts, tools, and memory for each task without changing model weights |
 | [Puter](https://github.com/HeyPuter/puter) | 44.3k | Computer Use | Open-source, self-hostable cloud desktop operating system |
 | [Agent-S](https://github.com/simular-ai/Agent-S) | 13.1k | Computer Use | Open agentic framework designed to use computers like a human |
+| [Bdesk](https://github.com/StavenCross/bdesk) | 6 | Computer Use | Gives agents Linux desktop controls over CLI and MCP with independent keyboard focus, a shared user account, files and network, and no security sandbox |
 | [Coworker](https://github.com/accomplish-ai/coworker) | 10.8k | Computer Use | Open-source AI coworker that lives on your desktop |
 | [Project NOMAD](https://github.com/Crosstalk-Solutions/project-nomad) | 44.8k | Computer Use | Self-contained, offline survival computer with tools, knowledge, and AI |
 | [CUA](https://github.com/trycua/cua) | 33.8k | Computer Use | Open-source infrastructure for Computer-Use Agents with sandboxes, SDKs, and benchmarks |
